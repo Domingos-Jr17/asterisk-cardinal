@@ -1,6 +1,6 @@
 # Cardinal USSD Framework
 
-*A minimal yet powerful Go framework for building USSD applications in Go.*
+*A minimal yet powerful TypeScript framework for building USSD applications, migrated from the original Go framework.*
 
 ---
 
@@ -44,7 +44,19 @@ Cardinal is **small, predictable, composable** — you only build what you need.
 
 ## 🚀 Getting Started
 
-### Install
+### Install (TypeScript)
+
+```bash
+npm install ussd-framework
+```
+
+Or with yarn:
+
+```bash
+yarn add ussd-framework
+```
+
+### Original Go Version
 
 ```bash
 go get github.com/grahms/cardinal
@@ -601,6 +613,27 @@ sequenceDiagram
 * **Composable** — build FSMs, REST-like routes, or simple switch/case.
 * **Predictable** — consistent numbering, back/exit.
 * **Testable** — simulate flows deterministically.
+
+---
+
+## 🔄 Migration Information
+
+This TypeScript framework is a complete migration from the original Go framework by Ismael Matsinhe. The migration preserves all functionality while adding:
+
+* **Full API Compatibility** — All functionality from the Go version preserved
+* **Type Safety** — Strong typing for all components  
+* **Modern JavaScript** — ES2020+ compatibility
+* **NPM Distribution** — Easy package management
+* **Complete Examples** — All Go examples ported to TypeScript in the `examples/` directory
+
+The TypeScript version maintains the same architecture and design philosophy as the original Go framework, ensuring a seamless transition for developers familiar with the original implementation.
+
+---
+
+## 📜 Authors
+
+* **Ismael Matsinhe** - Original Go framework author
+* **Domingos Timane Jr** - TypeScript migration and adaptation
 
 ---
 
